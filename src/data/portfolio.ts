@@ -38,7 +38,7 @@ export const PROFILE = {
   fullName: "Mahran Radifan Zhafir",
   nickname: "Manokrajin",
   role: "Sales & Marketing | Flutter Developer",
-  location: "Jakarta, ID",
+  location: "Banda Aceh, ID",
   yearsExperience: "3+ Years Experience",
   appsPublished: "4+ Live Apps",
   currentCompany: "Perum Bulog",
